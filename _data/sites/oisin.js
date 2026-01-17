@@ -10,4 +10,5 @@ module.exports = {
     "https://oisin.io/b",
     "https://ois.im"
 	]
+	skip: false
 };
